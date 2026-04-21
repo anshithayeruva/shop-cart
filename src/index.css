@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f6fa;
+  --surface: #ffffff;
+  --surface-muted: #f7f9ff;
+  --text: #1f2a44;
+  --muted: #57637f;
+  --link-color: #f1f2f6;
+  --border: rgba(0, 0, 0, 0.08);
+  --navbar-bg: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  --card-shadow: 0 16px 45px rgba(20, 36, 80, 0.1);
+  --card-shadow-hover: 0 24px 60px rgba(20, 36, 80, 0.15);
+  --button-bg: linear-gradient(135deg, #ff6b6b, #ff9f43);
+  --button-text: #ffffff;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f1724;
+  --surface: #151c2d;
+  --surface-muted: #19223e;
+  --text: #e8eef9;
+  --muted: #9aa5c0;
+  --link-color: #e8eef9;
+  --border: rgba(255, 255, 255, 0.08);
+  --navbar-bg: linear-gradient(135deg, #0b1220, #17243c, #1d2e4f);
+  --card-shadow: 0 16px 45px rgba(0, 0, 0, 0.45);
+  --card-shadow-hover: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --button-bg: linear-gradient(135deg, #ff8b7c, #ffbd5f);
+  --button-text: #0f1724;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
