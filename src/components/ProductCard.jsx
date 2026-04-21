@@ -12,7 +12,7 @@ const ProductCard = ({ product }) => {
       <button
         className={`wishlist-btn ${isWishlisted ? "active" : ""}`}
         onClick={() => (isWishlisted ? removeFromWishlist(product.id) : addToWishlist(product))}
-        aria-label={isWishlisted ? "Remove from wishlist" : "Add to wishlist"}
+        aria-label={isWishlisted ? "Remove from wishlists" : "Add to wishlist"}
       >
         ♥
       </button>
@@ -24,7 +24,7 @@ const ProductCard = ({ product }) => {
       <p className="product-price">${product.price}</p>
 
       <button className="cart-btn" onClick={() => addToCart(product)}>
-        Cart
+        Carts
       </button>
     </div>
   );
