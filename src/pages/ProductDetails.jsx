@@ -10,8 +10,10 @@ const ProductDetails = () => {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
+  const apiBase = import.meta.env.VITE_API 
+
   useEffect(() => {
-    fetch(`https://fakestoreapi.com/products/${id}`)
+    fetch(`${apiBase}/products/${id}`)
       .then((res) => res.json())
       .then((data) => {
         setProduct(data);

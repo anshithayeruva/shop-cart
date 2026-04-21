@@ -6,9 +6,10 @@ const Home = () => {
   const [products, setProducts] = useState([]);
   const [selectedCategory, setSelectedCategory] = useState("all");
   const [filteredProducts, setFilteredProducts] = useState([]);
+  const apiBase = import.meta.env.VITE_API
 
   useEffect(() => {
-    fetch("https://fakestoreapi.com/products")
+    fetch(`${apiBase}/products`)
       .then(res => res.json())
       .then(data => setProducts(data));
   }, []);

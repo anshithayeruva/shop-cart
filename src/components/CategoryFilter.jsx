@@ -3,9 +3,10 @@ import "./CategoryFilter.css";
 
 const CategoryFilter = ({ onCategoryChange, selectedCategory }) => {
   const [categories, setCategories] = useState([]);
+  const apiBase = import.meta.env.VITE_API
 
   useEffect(() => {
-    fetch("https://fakestoreapi.com/products/categories")
+    fetch(`${apiBase}/products/categories`)
       .then(res => res.json())
       .then(data => setCategories(data));
   }, []);
